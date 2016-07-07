@@ -1,3 +1,3 @@
-Welcome to the WebServiceGuide wiki!
+![logo](http://rovgis02.vta.org/vta_long_transparent.png)Welcome to the WebServiceGuide wiki!
 
-[Parcel Finder](http://rovgis01.vta.org/Html5Viewer_2_6/index.html?viewer=Parcel_Finder.HTML5_2_6)
+[Parcel Finder](http://rovgis02.vta.org/web/index.html?viewer=parcels)
