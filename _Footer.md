@@ -1,0 +1,1 @@
+![http://rovgis02.vta.org/vta_long_transparent.png](http://rovgis02.vta.org/vta_long_transparent.png)
