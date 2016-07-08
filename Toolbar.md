@@ -3,10 +3,21 @@
 
 This toolbar contains the basic tools used for navigating a map.
 
-* Home: Takes you to the home pane that shows information about the site.
-* Identify: Select either by clicking a point or dragging a rectangle to select data on the map.  Can also enable buffering to add a buffer before you make a selection. This will then select all features within the area you select plus the buffer.  The ability to select what layers you want to identify is also available.  Useful for when you want to view layers on the map, but don't want them included in your selection.
-* Pan: Tool to pan the map.
-* Zoom In/Out: Select an area to zoom in and out from.  Can also double click map to zoom in or use roller on mouse.
-* Full Extent: Zooms to full extent of map. (World View)
-* Previous Extent/Next Extent: Similar to back and forward history buttons in browser.  Takes you back to the previous map view or takes you forward to the next map view if you went back.
-* Bookmarks: Takes you to preset map extents or you can add your own.
+* **Home:** Takes you to the home pane that shows information about the site.
+* **Identify:** Select either by clicking a point or dragging a rectangle to select data on the map.  Can also enable buffering to add a buffer before you make a selection. This will then select all features within the area you select plus the buffer.  The ability to select what layers you want to identify is also available.  Useful for when you want to view layers on the map, but don't want them included in your selection.
+* **Pan:** Tool to pan the map.
+* **Zoom In/Out:** Select an area to zoom in and out from.  Can also double click map to zoom in or use roller on mouse.
+* **Full Extent:** Zooms to full extent of map. (World View)
+* **Previous Extent/Next Extent:** Similar to back and forward history buttons in browser.  Takes you back to the previous map view or takes you forward to the next map view if you went back.
+* **Bookmarks:** Takes you to preset map extents or you can add your own.
+
+###Tasks
+![Tasks](https://github.com/vta/WebServiceGuide/blob/master/Images/Tasks/Tasks.PNG)
+
+This toolbar contains the tools for sharing, printing, exporting, or adding data to the map.
+* **Print:** Opens the print dialog for creating the print template with legend. The template allows you to choose the page size, output format, resolution (96 dpi, 300 dpi), and map scale.  You can also add a title to the top of the page and notes that will show in the bottom right hand section of the page.  Unclick the "Lock print preview with map" to be able to adjust what area on the map you would like to print.  Click print for the file to be created.
+![printtasks](https://github.com/vta/WebServiceGuide/blob/master/Images/Tasks/Tasks_Print.PNG)
+
+* **Export:** Allows you to export just the map view as either a PNG, BMP, JPEG, TIFF, GeoTIFF, or PDF.  You can also include georeference data to make the image georeferenced.  This will allow you to add it to ArcMap or Google Earth and it will show up in the correct geographic location.  This tool does not include a legend or any other data.  Just the map view. 
+* **Share**: Opens a dialog to share the link via social media or email.  It will not share any drawings you have added, but it will share if zoomed in on a specific area.
+* **Upload:** This tool lets you upload csv, xlsx, kml, shp, gpx, or zip files containing geodatabases or shapefiles.  This will temporarily add the layer to the map for you to view.  Once the map is closed and re-opened that added shape will disappear.
