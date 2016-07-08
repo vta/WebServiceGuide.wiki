@@ -1,1 +1,1 @@
-![http://rovgis02.vta.org/vta_long_transparent.png](http://rovgis02.vta.org/vta_long_transparent.png)
+![VTA Logo](https://github.com/vta/vta.github.io/blob/master/VTA_Long_Transparent.png)
