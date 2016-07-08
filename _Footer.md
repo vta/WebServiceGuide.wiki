@@ -1,1 +1,1 @@
-![VTA Logo](https://github.com/vta/vta.github.io/blob/master/VTA_Long_Transparent.png)
+![VTA Logo](https://github.com/vta/vta.github.io/blob/master/geocortex_web_Logo.gif)
