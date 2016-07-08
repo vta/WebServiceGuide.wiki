@@ -1,1 +1,1 @@
-![VTA Logo](https://github.com/vta/vta.github.io/blob/master/geocortex_web_Logo.gif)
+VTA Wiki Home Page
