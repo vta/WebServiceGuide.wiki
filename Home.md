@@ -1,2 +1,4 @@
-Welcome to the WebServiceGuide wiki!
-
+Welcome to the We bService Guide wiki!
+The goal of the VTA Geographic Information Systems (GIS) web services is to be a strategic and
+effective tool in support of VTA’s vision for building partnerships and delivering transportation
+solutions to meet the evolving mobility needs in Santa Clara County.
