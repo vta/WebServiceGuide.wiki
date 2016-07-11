@@ -57,7 +57,8 @@ This tool allows you to enter coordinates to plot on the map or click on the map
 * **Locate Data:** ![FindData](https://github.com/vta/WebServiceGuide/blob/master/Images/FindData/FindData_Rectangle_Buffer.PNG)  
 This tools allows you to find data by point, freehand, line, polygon, or rectangle.  Once one of these is selected the toolbar expands to include buffering, snapping, and identifiable layers tools.  The buffer tool, when selected, allows you to specify a buffer distance around the area you select.  For example, if you select a point with a 50-foot buffer it will select all features within 50-feet of that point. To snap to certain features, click the enable snapping button then the Select Snapping Layers to select which layers to snap to.  The Identifiable Layers enables you to select which layers you want to search for on the map.  This is helpful to still view multiple layers, but only search on one layer.
 
-* **Query:** ![Query](https://github.com/vta/WebServiceGuide/blob/master/Images/FindData/FindData_Query.PNG)  
+* **Query:**  
+![Query](https://github.com/vta/WebServiceGuide/blob/master/Images/FindData/FindData_Query.PNG)  
 This tool allows you to perform a query on a selected data source.  This query is similar to an excel query.  First you select a data source/layer, then select the field to perform the query on and the value to query.  The option of providing a spatial filter within the current extent only performs the query in the current map view.  You can add multiple queries on one data source, but cannot query multiple data sources at once.
 
 * **Filter:** ![Filter](https://github.com/vta/WebServiceGuide/blob/master/Images/FindData/FindData_Filter.PNG)  
