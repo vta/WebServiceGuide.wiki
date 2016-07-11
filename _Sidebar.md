@@ -11,3 +11,5 @@
 [Map Widgets](https://github.com/vta/WebServiceGuide/wiki/Map-Widgets)
 
 [Right Click Functions](https://github.com/vta/WebServiceGuide/wiki/Right-Click-Functions)
+
+[Search Bar](https://github.com/vta/WebServiceGuide/wiki/Search-Bar)
