@@ -52,3 +52,4 @@ This toolbar allows you to locate data on the map either by plotting coordinates
 
 
 * **Plot Coordinates:** ![Coordinates](https://github.com/vta/WebServiceGuide/blob/master/Images/FindData/FindData_Coordinates.PNG) 
+This tool allows you to enter coordinates to plot on the map or click on the map to see the coordinates for that location. It gives you multiple format options in WGS84: lat/long (decimal degrees), degrees decimal minutes, degrees minutes seconds, or x/y.  Once coordinates are selected, to remove them from the map you can click the three dots next to the coordinates and select Delete.  You can also select Enable Snapping to snap to a layer then Select Snapping Layers to select which layers to snap to.
