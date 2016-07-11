@@ -36,3 +36,12 @@ This toolbar allows you to perform measuring functions and draw/export drawings 
 
 * **Draw:** ![Draw](https://github.com/vta/WebServiceGuide/blob/master/Images/Analysis/Analysis_Draw.PNG)
 This tool allows you to draw shapes on the map.  This includes points, text, lines, freehand line, freehand shape, ellipse, circle, polygon, or rectangle.  Once one of these are selected the Draw tool expands to show Snapping and Styles.  To snap to certain features, click the enable snapping button then the Select Snapping Layers to select which layers to snap to.  The Styles button opens a pop-up that gives you the option of choosing color and style for the drawing.
+
+
+###Find Data
+![Find Data](https://github.com/vta/WebServiceGuide/blob/master/Images/FindData/FindData.PNG)
+
+This toolbar allows you to locate data on the map either by plotting coordinates, selecting by shape, query, or filter.
+
+
+* **Plot Coordinates:** ![Coordinates](https://github.com/vta/WebServiceGuide/blob/master/Images/FindData/FindData_Coordinates.PNG) 
