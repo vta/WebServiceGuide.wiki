@@ -29,4 +29,4 @@ This toolbar allows you to perform measuring functions and draw/export drawings 
 
 * **Advanced Measuring:** 
 
-![Measuring](https://github.com/vta/WebServiceGuide/blob/master/Images/Analysis/Analysis_Measuring.PNG_
+![Measuring](https://github.com/vta/WebServiceGuide/blob/master/Images/Analysis/Analysis_Measuring.PNG)
