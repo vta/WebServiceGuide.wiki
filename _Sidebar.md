@@ -7,3 +7,5 @@
 [Layers/Legend](https://github.com/vta/WebServiceGuide/wiki/Layers-Legend)
 
 [I Want To...](https://github.com/vta/WebServiceGuide/wiki/I-Want-To...)
+
+[Map Widgets](https://github.com/vta/WebServiceGuide/wiki/Map-Widgets)
