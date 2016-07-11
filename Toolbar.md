@@ -15,8 +15,10 @@ This toolbar contains the basic tools used for navigating a map.
 ![Tasks](https://github.com/vta/WebServiceGuide/blob/master/Images/Tasks/Tasks.PNG)
 
 This toolbar contains the tools for sharing, printing, exporting, or adding data to the map.
-* **Print:** Opens the print dialog for creating the print template with legend. The template allows you to choose the page size, output format, resolution (96 dpi, 300 dpi), and map scale.  You can also add a title to the top of the page and notes that will show in the bottom right hand section of the page.  Unclick the "Lock print preview with map" to be able to adjust what area on the map you would like to print.  Click print for the file to be created.
+
 ![printtasks](https://github.com/vta/WebServiceGuide/blob/master/Images/Tasks/Tasks_Print.PNG)
+* **Print:** Opens the print dialog for creating the print template with legend. The template allows you to choose the page size, output format, resolution (96 dpi, 300 dpi), and map scale.  You can also add a title to the top of the page and notes that will show in the bottom right hand section of the page.  Unclick the "Lock print preview with map" to be able to adjust what area on the map you would like to print.  Click print for the file to be created.
+
 
 * **Export:** Allows you to export just the map view as either a PNG, BMP, JPEG, TIFF, GeoTIFF, or PDF.  You can also include georeference data to make the image georeferenced.  This will allow you to add it to ArcMap or Google Earth and it will show up in the correct geographic location.  This tool does not include a legend or any other data.  Just the map view. 
 * **Share**: Opens a dialog to share the link via social media or email.  It will not share any drawings you have added, but it will share if zoomed in on a specific area.
@@ -27,6 +29,6 @@ This toolbar contains the tools for sharing, printing, exporting, or adding data
 
 This toolbar allows you to perform measuring functions and draw/export drawings from the map.
 
+![Measuring](https://github.com/vta/WebServiceGuide/blob/master/Images/Analysis/Analysis_Measuring.PNG)
 * **Advanced Measuring:** This tools gives you the option to measure by line, freehand line, freehand shape, ellipse, circle, polygon, or rectangle.  Once one of these is selected the toolbar will expand to show the option of what measurement unit to use.  The top unit is the distance measurement and the bottom box is the area measurement unit.  To snap to certain features, click the enable snapping button then the Select Snapping Layers to select which layers to snap to.  When you perform the measurement on the map, it will show the line or shape with the measurements labeled on the map.  To remove the measurements from the map, click the Edit drop down arrow and select clear.  You can also export the line or shape to a new shapefile by clicking Export Drawings.
 
-![Measuring](https://github.com/vta/WebServiceGuide/blob/master/Images/Analysis/Analysis_Measuring.PNG)
