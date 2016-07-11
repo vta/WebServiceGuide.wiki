@@ -12,7 +12,7 @@ All webservices have the same overall layout.
 ###Layers/Legend
 [Layers] (https://github.com/vta/WebServiceGuide/wiki/Layers-Legend)
 
-###I Want To...
+###I Want To... Menu
 
 
 ###Search Bar
