@@ -1,7 +1,7 @@
-###Webservice Layout
+##Webservice Layout
 All webservices have the same overall layout.  
 ![OverallSite](https://github.com/vta/WebServiceGuide/blob/master/Images/Overall.PNG)
-####Toolbar
+###Toolbar
 [Navigation Toolbar] (https://github.com/vta/WebServiceGuide/wiki/Toolbar#navigation)
 
 [Tasks Toolbar] (https://github.com/vta/WebServiceGuide/wiki/Toolbar#tasks)
@@ -9,10 +9,10 @@ All webservices have the same overall layout.
 [Analysis Toolbar](https://github.com/vta/WebServiceGuide/wiki/Toolbar#analysis)
 
 [Find Data Toolbar](https://github.com/vta/WebServiceGuide/wiki/Toolbar#find-data)
-####Layers/Legend
+###Layers/Legend
 [Layers] (https://github.com/vta/WebServiceGuide/wiki/Layers-Legend)
 
-####I Want To...
+###I Want To...
 
 
-####Search Bar
+###Search Bar
