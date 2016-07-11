@@ -16,8 +16,8 @@ This toolbar contains the basic tools used for navigating a map.
 
 This toolbar contains the tools for sharing, printing, exporting, or adding data to the map.
 
-![printtasks](https://github.com/vta/WebServiceGuide/blob/master/Images/Tasks/Tasks_Print.PNG)
-* **Print:** Opens the print dialog for creating the print template with legend. The template allows you to choose the page size, output format, resolution (96 dpi, 300 dpi), and map scale.  You can also add a title to the top of the page and notes that will show in the bottom right hand section of the page.  Unclick the "Lock print preview with map" to be able to adjust what area on the map you would like to print.  Click print for the file to be created.
+
+* **Print:** ![printtasks](https://github.com/vta/WebServiceGuide/blob/master/Images/Tasks/Tasks_Print.PNG) Opens the print dialog for creating the print template with legend. The template allows you to choose the page size, output format, resolution (96 dpi, 300 dpi), and map scale.  You can also add a title to the top of the page and notes that will show in the bottom right hand section of the page.  Unclick the "Lock print preview with map" to be able to adjust what area on the map you would like to print.  Click print for the file to be created.
 
 
 * **Export:** Allows you to export just the map view as either a PNG, BMP, JPEG, TIFF, GeoTIFF, or PDF.  You can also include georeference data to make the image georeferenced.  This will allow you to add it to ArcMap or Google Earth and it will show up in the correct geographic location.  This tool does not include a legend or any other data.  Just the map view. 
