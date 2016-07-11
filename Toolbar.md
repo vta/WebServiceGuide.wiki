@@ -27,3 +27,6 @@ This toolbar contains the tools for sharing, printing, exporting, or adding data
 
 This toolbar allows you to perform measuring functions and draw/export drawings from the map.
 
+* **Advanced Measuring:** 
+
+![Measuring](https://github.com/vta/WebServiceGuide/blob/master/Images/Analysis/Analysis_Measuring.PNG_
