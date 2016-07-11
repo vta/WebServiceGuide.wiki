@@ -55,7 +55,7 @@ This toolbar allows you to locate data on the map either by plotting coordinates
 
 This tool allows you to enter coordinates to plot on the map or click on the map to see the coordinates for that location. It gives you multiple format options in WGS84: lat/long (decimal degrees), degrees decimal minutes, degrees minutes seconds, or x/y.  Once coordinates are selected, to remove them from the map you can click the three dots next to the coordinates and select Delete.  You can also select Enable Snapping to snap to a layer then Select Snapping Layers to select which layers to snap to.
 
-* **Find Data:** ![FindData](https://github.com/vta/WebServiceGuide/blob/master/Images/FindData/FindData_Rectangle_Buffer.PNG)
+* **Locate Data:** ![FindData](https://github.com/vta/WebServiceGuide/blob/master/Images/FindData/FindData_Rectangle_Buffer.PNG)
 
 This tools allows you to find data by point, freehand, line, polygon, or rectangle.  Once one of these is selected the toolbar expands to include buffering, snapping, and identifiable layers tools.  The buffer tool, when selected, allows you to specify a buffer distance around the area you select.  For example, if you select a point with a 50-foot buffer it will select all features within 50-feet of that point. To snap to certain features, click the enable snapping button then the Select Snapping Layers to select which layers to snap to.  The Identifiable Layers enables you to select which layers you want to search for on the map.  This is helpful to still view multiple layers, but only search on one layer.
 
