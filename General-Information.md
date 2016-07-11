@@ -5,6 +5,10 @@ All webservices have the same overall layout.
 [Navigation Toolbar] (https://github.com/vta/WebServiceGuide/wiki/Toolbar#navigation)
 
 [Tasks Toolbar] (https://github.com/vta/WebServiceGuide/wiki/Toolbar#tasks)
+
+[Analysis Toolbar](https://github.com/vta/WebServiceGuide/wiki/Toolbar#analysis)
+
+[Find Data Toolbar](https://github.com/vta/WebServiceGuide/wiki/Toolbar#find-data)
 ####Layers/Legend
 
 
