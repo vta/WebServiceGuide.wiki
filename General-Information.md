@@ -15,4 +15,7 @@ All webservices have the same overall layout.
 ###I Want To... Menu
 [I Want To...](https://github.com/vta/WebServiceGuide/wiki/I-Want-To...)
 
+###Map Widgets
+[Map Widgets](https://github.com/vta/WebServiceGuide/wiki/Map-Widgets)
+
 ###Search Bar
