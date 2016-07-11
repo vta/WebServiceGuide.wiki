@@ -13,6 +13,6 @@ All webservices have the same overall layout.
 [Layers] (https://github.com/vta/WebServiceGuide/wiki/Layers-Legend)
 
 ###I Want To... Menu
-
+[I Want To...](https://github.com/vta/WebServiceGuide/wiki/I-Want-To...)
 
 ###Search Bar
