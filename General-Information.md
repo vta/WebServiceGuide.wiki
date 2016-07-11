@@ -20,4 +20,3 @@ All webservices have the same overall layout.
 
 [Right Click Functions](https://github.com/vta/WebServiceGuide/wiki/Right-Click-Functions)
 
-###Search Bar
