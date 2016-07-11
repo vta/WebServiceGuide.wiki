@@ -21,3 +21,9 @@ This toolbar contains the tools for sharing, printing, exporting, or adding data
 * **Export:** Allows you to export just the map view as either a PNG, BMP, JPEG, TIFF, GeoTIFF, or PDF.  You can also include georeference data to make the image georeferenced.  This will allow you to add it to ArcMap or Google Earth and it will show up in the correct geographic location.  This tool does not include a legend or any other data.  Just the map view. 
 * **Share**: Opens a dialog to share the link via social media or email.  It will not share any drawings you have added, but it will share if zoomed in on a specific area.
 * **Upload:** This tool lets you upload csv, xlsx, kml, shp, gpx, or zip files containing geodatabases or shapefiles.  This will temporarily add the layer to the map for you to view.  Once the map is closed and re-opened that added shape will disappear.
+
+###Analysis
+![Analysis](https://github.com/vta/WebServiceGuide/blob/master/Images/Analysis/Analysis.PNG)
+
+This toolbar allows you to perform measuring functions and draw/export drawings from the map.
+
