@@ -10,7 +10,7 @@ All webservices have the same overall layout.
 
 [Find Data Toolbar](https://github.com/vta/WebServiceGuide/wiki/Toolbar#find-data)
 ####Layers/Legend
-
+[Layers] (https://github.com/vta/WebServiceGuide/wiki/Layers-Legend)
 
 ####I Want To...
 
