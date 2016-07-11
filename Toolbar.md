@@ -27,6 +27,6 @@ This toolbar contains the tools for sharing, printing, exporting, or adding data
 
 This toolbar allows you to perform measuring functions and draw/export drawings from the map.
 
-* **Advanced Measuring:** 
+* **Advanced Measuring:** This tools gives you the option to measure by line, freehand line, freehand shape, ellipse, circle, polygon, or rectangle.  Once one of these is selected the toolbar will expand to show the option of what measurement unit to use.  The top unit is the distance measurement and the bottom box is the area measurement unit.  To snap to certain features, click the enable snapping button then the Select Snapping Layers to select which layers to snap to.  When you perform the measurement on the map, it will show the line or shape with the measurements labeled on the map.  To remove the measurements from the map, click the Edit drop down arrow and select clear.  You can also export the line or shape to a new shapefile by clicking Export Drawings.
 
 ![Measuring](https://github.com/vta/WebServiceGuide/blob/master/Images/Analysis/Analysis_Measuring.PNG)
