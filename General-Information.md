@@ -1,5 +1,6 @@
-##Webservice Layout
 ****
+##Webservice Layout
+
 All webservices have the same overall layout.  
 ![OverallSite](https://github.com/vta/WebServiceGuide/blob/master/Images/Overall.PNG)
 ****
