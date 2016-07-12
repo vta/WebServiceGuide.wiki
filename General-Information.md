@@ -22,3 +22,5 @@ All webservices have the same overall layout.
 
 [Search Bar](https://github.com/vta/WebServiceGuide/wiki/Search-Bar)
 
+[Identify Results](https://github.com/vta/WebServiceGuide/wiki/Identify-Results)
+
