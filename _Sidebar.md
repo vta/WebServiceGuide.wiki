@@ -1,4 +1,4 @@
-[Home](https://github.com/vta/WebServiceGuide/wiki)
+[Wiki Home](https://github.com/vta/WebServiceGuide/wiki)
 
 [General Information](https://github.com/vta/WebServiceGuide/wiki/General-Information)
 
