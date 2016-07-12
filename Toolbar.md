@@ -81,3 +81,4 @@ This tool allows you to perform a query on a selected data source.  This query i
 * **Filter:**  
 ![Filter](https://github.com/vta/WebServiceGuide/blob/master/Images/FindData/FindData_Filter.PNG)  
 This tool is very similar to query except that it doesn't give you a results tab.  It simply filters the data and displays it on the map.  First you choose the data source/layer, the select the field to perform the filter on the and the value to filter. The option of providing a spatial filter within the current extent only performs the filter in the current map view.  Once you click filter it will only display the selected features on the map.  Make sure the layer you are selecting is turned on and in view.
+****
