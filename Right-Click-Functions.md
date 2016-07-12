@@ -1,3 +1,4 @@
+****
 ###Right Click Functions
 ![RightClick](https://github.com/vta/WebServiceGuide/blob/master/Images/OtherTools/RightClick.PNG)  
 This tool is very helpful to find a quick address or coordinates of a location.
@@ -10,3 +11,4 @@ This tool is very helpful to find a quick address or coordinates of a location.
 * **Add Some Text:** This brings up the text pop up to add text to the location on the map.  To edit or erase that text go to the Analysis toolbar and click Edit, Clear.
 
 * **Center the Map Here:** This centers the map to that location.
+****
