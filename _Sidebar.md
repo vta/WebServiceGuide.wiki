@@ -13,3 +13,5 @@
 [Right Click Functions](https://github.com/vta/WebServiceGuide/wiki/Right-Click-Functions)
 
 [Search Bar](https://github.com/vta/WebServiceGuide/wiki/Search-Bar)
+
+[Identify Results](https://github.com/vta/WebServiceGuide/wiki/Identify-Results)
