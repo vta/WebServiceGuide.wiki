@@ -1,3 +1,4 @@
+****
 ###I Want To... Menu
 ![Iwantto](https://github.com/vta/WebServiceGuide/blob/master/Images/OtherTools/IWantTo.PNG)  
 This menu gives you quick access to commonly used tools.
@@ -8,3 +9,4 @@ This menu gives you quick access to commonly used tools.
 * **Identify by Rectangle/Freehand:** Select either by clicking a point or dragging a rectangle to select data on the map.  Can also enable buffering to add a buffer before you make a selection. This will then select all features within the area you select plus the buffer.  The ability to select what layers you want to identify is also available.  Useful for when you want to view layers on the map, but don't want them included in your selection.
 
 * **Return to Initial Map Extent:** Returns you to the initial map view of the site.
+****
