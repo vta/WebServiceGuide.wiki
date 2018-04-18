@@ -1,5 +1,5 @@
 ****
-###Legend
+### Legend
 ![legend](https://github.com/vta/WebServiceGuide/blob/master/Images/OtherTools/Legend.PNG)  
 The layers pane, or legend, shows all available layers and their corresponding symbology.
 * The gray boxes with check marks mean that the layer is turned on.
