@@ -1,5 +1,5 @@
 ****
-###Right Click Functions
+### Right Click Functions
 ![RightClick](https://github.com/vta/WebServiceGuide/blob/master/Images/OtherTools/RightClick.PNG)  
 This tool is very helpful to find a quick address or coordinates of a location.
 * **Find Data on the Map:** This does a data search on the point that was clicked.  Brings up search results for all active layers.
