@@ -1,5 +1,5 @@
 ****
-###Identify Results
+### Identify Results
 ![IdentifyResults](https://github.com/vta/WebServiceGuide/blob/master/Images/SearchResults/IdentifyResults.PNG)
 
 Once you have used the Find Data tools to locate data and the Identify Results pane appears, there are many tools available to you.  They are all in the hamburger button located at the top right of the pane.  Here is a breakdown of the tools.
