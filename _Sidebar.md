@@ -2,7 +2,7 @@
 
 [General Information](https://github.com/vta/WebServiceGuide/wiki/General-Information)
 
-[Toolbar] (https://github.com/vta/WebServiceGuide/wiki/Toolbar)
+[Toolbar](https://github.com/vta/WebServiceGuide/wiki/Toolbar)
 
 [Layers/Legend](https://github.com/vta/WebServiceGuide/wiki/Layers-Legend)
 
