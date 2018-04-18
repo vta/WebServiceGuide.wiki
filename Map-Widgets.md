@@ -1,5 +1,5 @@
 ****
-###Map Widgets
+### Map Widgets
 ![Widgets](https://github.com/vta/WebServiceGuide/blob/master/Images/OtherTools/ExpandedWidgets.PNG)  
 These are buttons on the bottom left of the screen that give you information about the map, ability to change scale, and view different basemaps.
 * **Basemaps:**  
