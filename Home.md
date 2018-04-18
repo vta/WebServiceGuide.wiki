@@ -1,4 +1,4 @@
-![VTALOGO](https://github.com/vta/WebServiceGuide/blob/master/Images/VTA_Long_Transparent.gif)
+![VTALOGO](https://s3-us-west-2.amazonaws.com/gis-open-data-portal/images/vtalogotrans.png)
 ****
 Welcome to the Web Service Guide wiki!
 The goal of the VTA Geographic Information Systems (GIS) web services is to be a strategic and
