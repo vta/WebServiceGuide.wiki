@@ -21,7 +21,7 @@ This toolbar contains the basic tools used for navigating a map.
 
 
 ****
-###Tasks
+### Tasks
 
 ![Tasks](https://github.com/vta/WebServiceGuide/blob/master/Images/Tasks/Tasks.PNG)
 
@@ -38,7 +38,7 @@ Opens the print dialog for creating the print template with legend. The template
 * **Upload:** This tool lets you upload csv, xlsx, kml, shp, gpx, or zip files containing geodatabases or shapefiles.  This will temporarily add the layer to the map for you to view.  Once the map is closed and re-opened that added shape will disappear.
 
 ****
-###Analysis
+### Analysis
 
 ![Analysis](https://github.com/vta/WebServiceGuide/blob/master/Images/Analysis/Analysis.PNG)
 
@@ -59,7 +59,7 @@ This tool allows you to draw shapes on the map.  This includes points, text, lin
 
 ****
 
-###Find Data
+### Find Data
 
 ![Find Data](https://github.com/vta/WebServiceGuide/blob/master/Images/FindData/FindData.PNG)
 
